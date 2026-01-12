@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="rzOnmzNPwmGU9" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:lom="http://ltsc.ieee.org/xsd/LOM" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd http://ltsc.ieee.org/xsd/LOM lom.xsd">
+	<metadata>
+		<schema>ADL SCORM</schema>
+		<schemaversion>2004 4th Edition</schemaversion>
+		<lom:lom>
+			<lom:general>
+				<lom:title>
+					<lom:string>تطبيق امتحان انكليزي سادس ابتدائي 4 يونتات</lom:string>
+				</lom:title>
+			</lom:general>
+			<lom:educational>
+				<lom:typicalLearningTime>
+					<lom:duration>PT1H0M0S</lom:duration>
+				</lom:typicalLearningTime>
+			</lom:educational>
+		</lom:lom>
+	</metadata>
+	<organizations default="rzOnmzNPwmGU9_organization">
+		<organization identifier="rzOnmzNPwmGU9_organization">
+			<title>تطبيق امتحان انكليزي سادس ابتدائي 4 يونتات</title>
+			<item identifier="A1F54C75-D07E-44B5-8A5F-946D966D6EE9" identifierref="resource">
+				<title>Untitled Quiz</title>
+				<imsss:sequencing>
+					<imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true"/>
+			       	</imsss:sequencing>
+			</item>
+			<imsss:sequencing>
+				<imsss:controlMode flow="true"/>
+			</imsss:sequencing>
+		</organization>
+	</organizations>
+	<resources>
+		<resource identifier="resource" type="webcontent" adlcp:scormType="sco" href="res/index.html">
+			<file href="res/data/apple-touch-icon.png"/>
+<file href="res/data/audios/snd-754df3555d49b81990d39eb58807a599d25a3b11.mp3"/>
+<file href="res/data/audios/snd-7db9b80ee6d5b7ea9b6e1bf96b7bde11e24eed24.mp3"/>
+<file href="res/data/audios/snd-c4d49106a97b47550ce1357162150e1c5e21b9dd.mp3"/>
+<file href="res/data/audios/snd-d0a94db627cd61385d912598cc932875fda19e79.mp3"/>
+<file href="res/data/audios/snd-dd75a290f8388821c4ac7ce164cacdc1f709fd6f.mp3"/>
+<file href="res/data/audios/snd-efd0293bf51a7143d8c7367b9f1a0ebfc1348bcb.mp3"/>
+<file href="res/data/browsersupport.js"/>
+<file href="res/data/favicon.ico"/>
+<file href="res/data/fonts/fnt0.woff"/>
+<file href="res/data/fonts/fnt1.woff"/>
+<file href="res/data/fonts/fnt2.woff"/>
+<file href="res/data/fonts/fnt3.woff"/>
+<file href="res/data/fonts/fnt4.woff"/>
+<file href="res/data/fonts/fnt5.woff"/>
+<file href="res/data/fonts/fnt6.woff"/>
+<file href="res/data/fonts/fnt7.woff"/>
+<file href="res/data/fonts/fnt8.woff"/>
+<file href="res/data/goodbye.html"/>
+<file href="res/data/html5-unsupported.html"/>
+<file href="res/data/images/00c1-7d74-d43b-befb.jpg"/>
+<file href="res/data/images/1e00-45b1-3dc2-dd15.png"/>
+<file href="res/data/images/1e5f-bc83-154e-369d.jpg"/>
+<file href="res/data/images/2183-aeda-c94d-cdfe.png"/>
+<file href="res/data/images/233d-0864-a42c-75d5.jpg"/>
+<file href="res/data/images/2352-d363-8240-4cb9.png"/>
+<file href="res/data/images/2a39-620c-913f-5302.png"/>
+<file href="res/data/images/4d13-9a77-f090-497e.jpg"/>
+<file href="res/data/images/597d-5838-19be-5ee1.jpg"/>
+<file href="res/data/images/5c79-83ee-5c25-6e06.jpg"/>
+<file href="res/data/images/603f-5935-f487-b7f9.jpg"/>
+<file href="res/data/images/60a7-5578-5cb9-4760.jpg"/>
+<file href="res/data/images/6b5d-ac0d-ec47-f24c.png"/>
+<file href="res/data/images/6c71-dc28-014b-bbd5.png"/>
+<file href="res/data/images/727e-a994-5c45-7f70.png"/>
+<file href="res/data/images/7337-8ce7-7a51-1514.png"/>
+<file href="res/data/images/81c1-2c68-bc05-750d.png"/>
+<file href="res/data/images/8c0d-b57c-87a0-5420.jpg"/>
+<file href="res/data/images/9ab0-cf8f-9244-36f6.jpg"/>
+<file href="res/data/images/b039-e939-2d24-f2e2.png"/>
+<file href="res/data/images/bd29-2e7c-f453-7787.jpg"/>
+<file href="res/data/images/bf15-0fc2-f61a-afe2.jpg"/>
+<file href="res/data/images/cc14-f0cc-40ac-5797.jpg"/>
+<file href="res/data/images/d7cb-926d-ff91-48ac.png"/>
+<file href="res/data/images/f08b-c558-c75d-4cc9.jpg"/>
+<file href="res/data/images/f9a6-b674-1396-d909.jpg"/>
+<file href="res/data/images/img-001df9910c2a7a0a1f290891181b442981115930.jpg"/>
+<file href="res/data/images/img-00d16a9b416b9e10f8c3ed644d7bd365630c36e7.jpg"/>
+<file href="res/data/images/img-07dfcad22eac89fc332b61f364baa3ef10ef32d4.jpg"/>
+<file href="res/data/images/img-096d5b8b0647124f539f99e40eb1432f736fc5fd.jpg"/>
+<file href="res/data/images/img-0eac3f3197e4e6427364c9d7ab9339a6b525a3f2.jpg"/>
+<file href="res/data/images/img-1655041c692f9ff78c56f70c2d99bb3e3d9830fc.jpg"/>
+<file href="res/data/images/img-17b470d580f36ae8340d5571f2e12551da3392a3.png"/>
+<file href="res/data/images/img-17bacdecc580dcf88abee2273184286dab68ab8d.png"/>
+<file href="res/data/images/img-1a53c57c3328a2c6966eb7390f6e28986eaf034f.png"/>
+<file href="res/data/images/img-1a91fb7d096bcdb9b9d6727110de0894159c3d70.jpg"/>
+<file href="res/data/images/img-1b87da0466697976deda3fbe838979812ff87400.png"/>
+<file href="res/data/images/img-1dfb57a90de09bddb6c611ffb3fc202c9612952e.png"/>
+<file href="res/data/images/img-22e5ac4abda17b8e66650595e4568157bc66f7a1.png"/>
+<file href="res/data/images/img-25a2dbf881e4a5ed561a0219d99a835d08def997.png"/>
+<file href="res/data/images/img-33ecfe2c1ba4379b358d00cca18eae606c94f36c.jpg"/>
+<file href="res/data/images/img-37bc4476f11016af254d82dd67bea5a26e14d1e3.jpg"/>
+<file href="res/data/images/img-3c414dd2584eb86d9c180cbb45e9d8beda6f90f2.png"/>
+<file href="res/data/images/img-3ebe06e71b9b90e389e92de8ef3871fa557713ac.jpg"/>
+<file href="res/data/images/img-4193b69b8a1a5aad4754aa8d366b279ad3c6993d.jpg"/>
+<file href="res/data/images/img-41ed0b5d0258816c4844b8d099e3319dd7dcfc47.jpg"/>
+<file href="res/data/images/img-45b43fd84487cbb0e6724f93b356ce7a6650f3ec.jpg"/>
+<file href="res/data/images/img-4640233b841614a84d96de114dc85fe743fe14d9.png"/>
+<file href="res/data/images/img-474c1434c2f6ac6d9af9d6b22907935c1b659aff.png"/>
+<file href="res/data/images/img-489c2076d0210960a80678a88bf0a469d2c57466.jpg"/>
+<file href="res/data/images/img-49c025133742a405e198cdaaec08dff7ee234f2d.jpg"/>
+<file href="res/data/images/img-4b972cc9391511fa0a3b4254aeb76f522c016b0b.jpg"/>
+<file href="res/data/images/img-4cc8f6fd52ded04848eb50b1a9ffd591978ebd8e.jpg"/>
+<file href="res/data/images/img-4ddf38c87e4e32735b5c660cc4b8d0ce754dc5db.png"/>
+<file href="res/data/images/img-5314a24b16decd45723eb1d0c32621c77a877370.jpg"/>
+<file href="res/data/images/img-55cd8e1d3425365b4352247c7e21378b41186e29.jpg"/>
+<file href="res/data/images/img-5d23573492caf51c20ef47ebd034db4a692794c4.jpg"/>
+<file href="res/data/images/img-64cd46083bdfe883a3962418540fe566eb0d6ddd.jpg"/>
+<file href="res/data/images/img-64d37907d2efb6155b2fc48b9fe6f5fa5bbf0093.jpg"/>
+<file href="res/data/images/img-67db6ca78942e0a642b8cf1b9fad85390d32b5b5.png"/>
+<file href="res/data/images/img-686552ce022f10b1925df42a041fb71daa0384dc.jpg"/>
+<file href="res/data/images/img-6be1b6a9c1309004b6206b75fd742ee3d9c56ad4.png"/>
+<file href="res/data/images/img-763d17439c4d1ddbb2d8d002b57683c36115f54d.jpg"/>
+<file href="res/data/images/img-772e0b1339ec4d8dbd793229abf0f604d1eb7c42.png"/>
+<file href="res/data/images/img-78f053dfc3df8e03ebac9ac72a610f6a3a0ee32e.png"/>
+<file href="res/data/images/img-79e369d400b7922d883610eecead36023e7b7ce2.jpg"/>
+<file href="res/data/images/img-7a8f39684da9a1ff781b4aa7448cadcdbb5ae330.png"/>
+<file href="res/data/images/img-7b08a5dac3a5de2de08e07a73871d29cabcfa02a.png"/>
+<file href="res/data/images/img-855549a34e3b0abb78c315fa4718072c76ac9466.jpg"/>
+<file href="res/data/images/img-86d4ed040685063ab4c5d2a8abf60401f170b171.jpg"/>
+<file href="res/data/images/img-8fdfa433d1b520498590ff01a27008cc62681e5a.jpg"/>
+<file href="res/data/images/img-913928cf58208348ab61ef953817c4d67339a1b0.png"/>
+<file href="res/data/images/img-9690ab529048a1438bbba50528720c247dd9d329.png"/>
+<file href="res/data/images/img-9691589dd836d6d3744e485a9100b927712b0b2f.jpg"/>
+<file href="res/data/images/img-9b8bb109549939d88582b5cef32f3f62a65a2a0c.png"/>
+<file href="res/data/images/img-9cc94ca54ef589b39943a7647db2bde52e5e8597.png"/>
+<file href="res/data/images/img-a1fd4c0c3caa102a69ffe228f9241ef3a91851d7.jpg"/>
+<file href="res/data/images/img-a20125d469dda9d48f4fd67b243aeada27b3b874.png"/>
+<file href="res/data/images/img-a5323ce9be7d4f8e1f3ee285d9f62f90a7b30845.jpg"/>
+<file href="res/data/images/img-a54ded88c5741af17d9419711b5cd50d8c1bba37.jpg"/>
+<file href="res/data/images/img-abecc91f979b63c63b435607a83bcde48c448d6f.png"/>
+<file href="res/data/images/img-b14adf8d888f36b1538c5c833bf773f9393a65be.jpg"/>
+<file href="res/data/images/img-b161873faa75a3ac8f5c10e0354e6c84d7873fc7.jpg"/>
+<file href="res/data/images/img-b33a2d1d7b0bbe4ab44b3e5a0fe68d350d724434.jpg"/>
+<file href="res/data/images/img-b3c78fba159b1b6ad1b1429eec8df77284fcb5a3.jpg"/>
+<file href="res/data/images/img-b50efbf12063c0b8a21a59754d1b89a8f2e74736.png"/>
+<file href="res/data/images/img-b5a35a4785dccee8ec7acff2beafa6b7138a9da2.jpg"/>
+<file href="res/data/images/img-b851f22f7a0b505e7d887a6a4aa6370743c90402.png"/>
+<file href="res/data/images/img-bee24ec8926a0eafee0c8984a26cf908d45a8df8.jpg"/>
+<file href="res/data/images/img-c52094da513a0c7aa9b7c971ed45bffef226c9d2.png"/>
+<file href="res/data/images/img-cfa0a4c4e0213de56ab311d755d00ff4ac018bfe.jpg"/>
+<file href="res/data/images/img-d1f9e8c3277beacca20ca626cd746c82b719a8aa.jpg"/>
+<file href="res/data/images/img-d6bdde74341f107bd95d7f0e55f9b4a26b1b2d99.jpg"/>
+<file href="res/data/images/img-d846db048c11d883114e14186d970db85c816054.png"/>
+<file href="res/data/images/img-dab6e7f26bea442ca45d7bc7f04f5b13bdbe9bb8.png"/>
+<file href="res/data/images/img-dc60ce8907ff059f71e8560b2376c2e1682741d8.png"/>
+<file href="res/data/images/img-e0d90877d654c132d24156a088d74281b5f902b8.png"/>
+<file href="res/data/images/img-e0ef01f0c4634341a30a49728afa7b53212f08cc.jpg"/>
+<file href="res/data/images/img-ee228e963b26e82bed5f75f86b2adacb4f306031.png"/>
+<file href="res/data/images/img-ef3181541c07b300013eb897ba3416a8ef8eacf8.jpg"/>
+<file href="res/data/images/img-f0fd60ad0d1b37c559b002bed58663eb5d6baf98.jpg"/>
+<file href="res/data/images/img-f175835583b0304f319eb668df77a2956d2e5259.png"/>
+<file href="res/data/images/img-f4ab1dfa9699d07ec05fc0859b4cfcf8b3bc0839.jpg"/>
+<file href="res/data/images/img-f5f3f8afd00dcd4619ec4aa4b8f575ca476ffe66.jpg"/>
+<file href="res/data/images/img-f91b1d8873d85d76c53b36e786dad2dc38880eaf.jpg"/>
+<file href="res/data/images/img-fdd401547388b8849be98bc92a14a620e515a505.png"/>
+<file href="res/data/images/img-ff30eacf493f1d4a9b8f06fca76192c7e9f70576.jpg"/>
+<file href="res/data/images/img-ffe8702e3f7d0d987b59236aa1004f266ccf71a1.jpg"/>
+<file href="res/data/lms.js"/>
+<file href="res/data/player.js"/>
+<file href="res/index.html"/>
+
+		</resource>
+	</resources>
+</manifest>
